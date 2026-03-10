@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: trusting-curran-d65bf1d1b9-srv
+  namespace: apps-dev
+spec:
+  selector:
+    app: trusting-curran-d65bf1d1b9
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
